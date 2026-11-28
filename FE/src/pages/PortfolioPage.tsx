@@ -73,7 +73,7 @@ export default function PortfolioPage() {
           <h1>
             We turn ideas
             <br />
-            into <span>impact.</span>
+            intro <span>impact.</span>
           </h1>
 
           <p className="hero-description">
